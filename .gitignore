@@ -1,0 +1,5 @@
+gcache-redis-clone
+client/main
+*.log
+*.exe
+bin/
