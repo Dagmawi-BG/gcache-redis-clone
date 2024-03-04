@@ -6,3 +6,4 @@
 - 2024-03-02: Initialize Go project module and cache package structure
 - 2024-03-02: Refactor connection pool handling
 - 2024-03-04: Optimize TCP write buffer sizes
+- 2024-03-04: Add item eviction timer to purge expired TTL keys
