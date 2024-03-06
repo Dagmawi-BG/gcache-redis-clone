@@ -8,3 +8,4 @@
 - 2024-03-04: Optimize TCP write buffer sizes
 - 2024-03-04: Add item eviction timer to purge expired TTL keys
 - 2024-03-05: Build parser for custom TCP text protocol
+- 2024-03-06: Refactor connection pool handling
