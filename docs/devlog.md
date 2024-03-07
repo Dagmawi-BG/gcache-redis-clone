@@ -11,3 +11,4 @@
 - 2024-03-06: Refactor connection pool handling
 - 2024-03-06: Handle client connection close and EOF gracefully
 - 2024-03-06: Build parser for custom TCP text protocol
+- 2024-03-07: Support WAL (Write-Ahead Log) for simple persistence
