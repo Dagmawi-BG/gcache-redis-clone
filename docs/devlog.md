@@ -14,3 +14,4 @@
 - 2024-03-07: Support WAL (Write-Ahead Log) for simple persistence
 - 2024-03-08: Fix race condition in eviction timer loop
 - 2024-03-08: Build interactive CLI client for testing connection
+- 2024-03-10: Handle client connection close and EOF gracefully
