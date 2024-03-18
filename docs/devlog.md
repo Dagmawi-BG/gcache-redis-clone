@@ -15,3 +15,4 @@
 - 2024-03-08: Fix race condition in eviction timer loop
 - 2024-03-08: Build interactive CLI client for testing connection
 - 2024-03-10: Handle client connection close and EOF gracefully
+- 2024-03-18: Handle client connection close and EOF gracefully
