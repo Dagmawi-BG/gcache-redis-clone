@@ -18,3 +18,4 @@
 - 2024-03-18: Handle client connection close and EOF gracefully
 - 2024-03-18: Initialize Go project module and cache package structure
 - 2024-03-19: Optimize evictor ticker frequency and lock contention
+- 2024-03-26: Optimize TCP write buffer sizes
