@@ -21,3 +21,4 @@
 - 2024-03-26: Optimize TCP write buffer sizes
 - 2024-03-27: Build interactive CLI client for testing connection
 - 2024-03-29: Connect TCP handler to cache controller logic
+- 2024-04-01: Fix race condition in eviction timer loop
