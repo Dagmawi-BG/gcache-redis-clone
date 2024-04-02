@@ -23,3 +23,4 @@
 - 2024-03-29: Connect TCP handler to cache controller logic
 - 2024-04-01: Fix race condition in eviction timer loop
 - 2024-04-02: Initialize Go project module and cache package structure
+- 2024-04-02: Write concurrency benchmarks for cache reads vs writes
