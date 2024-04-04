@@ -25,3 +25,4 @@
 - 2024-04-02: Initialize Go project module and cache package structure
 - 2024-04-02: Write concurrency benchmarks for cache reads vs writes
 - 2024-04-03: Build parser for custom TCP text protocol
+- 2024-04-04: Add DEL and KEYS commands to TCP server interface
