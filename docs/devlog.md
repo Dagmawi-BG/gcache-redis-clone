@@ -28,3 +28,4 @@
 - 2024-04-04: Add DEL and KEYS commands to TCP server interface
 - 2024-04-14: Fix race condition in eviction timer loop
 - 2024-04-14: Setup TCP server socket listener on port 6379
+- 2024-04-14: Fix race condition in eviction timer loop
