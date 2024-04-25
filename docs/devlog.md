@@ -35,3 +35,4 @@
 - 2024-04-20: Optimize evictor ticker frequency and lock contention
 - 2024-04-22: Build parser for custom TCP text protocol
 - 2024-04-22: Write concurrency benchmarks for cache reads vs writes
+- 2024-04-25: Optimize TCP write buffer sizes
