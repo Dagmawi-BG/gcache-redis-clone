@@ -36,3 +36,4 @@
 - 2024-04-22: Build parser for custom TCP text protocol
 - 2024-04-22: Write concurrency benchmarks for cache reads vs writes
 - 2024-04-25: Optimize TCP write buffer sizes
+- 2024-04-26: Build interactive CLI client for testing connection
