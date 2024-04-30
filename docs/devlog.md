@@ -39,3 +39,4 @@
 - 2024-04-26: Build interactive CLI client for testing connection
 - 2024-04-29: Add DEL and KEYS commands to TCP server interface
 - 2024-04-29: Replay WAL log on server startup to restore state
+- 2024-04-30: Fix race condition in eviction timer loop
