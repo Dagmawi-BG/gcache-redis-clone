@@ -41,3 +41,4 @@
 - 2024-04-29: Replay WAL log on server startup to restore state
 - 2024-04-30: Fix race condition in eviction timer loop
 - 2024-05-02: Support WAL (Write-Ahead Log) for simple persistence
+- 2024-05-06: Build parser for custom TCP text protocol
