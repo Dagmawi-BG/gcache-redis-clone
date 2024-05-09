@@ -43,3 +43,4 @@
 - 2024-05-02: Support WAL (Write-Ahead Log) for simple persistence
 - 2024-05-06: Build parser for custom TCP text protocol
 - 2024-05-09: Add DEL and KEYS commands to TCP server interface
+- 2024-05-09: Initialize Go project module and cache package structure
