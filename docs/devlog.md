@@ -45,3 +45,4 @@
 - 2024-05-09: Add DEL and KEYS commands to TCP server interface
 - 2024-05-09: Initialize Go project module and cache package structure
 - 2024-05-10: Add item eviction timer to purge expired TTL keys
+- 2024-05-12: Add item eviction timer to purge expired TTL keys
