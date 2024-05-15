@@ -48,3 +48,4 @@
 - 2024-05-12: Add item eviction timer to purge expired TTL keys
 - 2024-05-12: Setup TCP server socket listener on port 6379
 - 2024-05-14: Build parser for custom TCP text protocol
+- 2024-05-15: Refactor connection pool handling
