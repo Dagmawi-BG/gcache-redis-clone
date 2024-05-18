@@ -50,3 +50,4 @@
 - 2024-05-14: Build parser for custom TCP text protocol
 - 2024-05-15: Refactor connection pool handling
 - 2024-05-16: Add unit tests for cache Get, Set, and Delete
+- 2024-05-18: Initialize Go project module and cache package structure
