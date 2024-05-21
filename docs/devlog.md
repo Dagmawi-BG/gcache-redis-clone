@@ -51,3 +51,4 @@
 - 2024-05-15: Refactor connection pool handling
 - 2024-05-16: Add unit tests for cache Get, Set, and Delete
 - 2024-05-18: Initialize Go project module and cache package structure
+- 2024-05-21: Replay WAL log on server startup to restore state
