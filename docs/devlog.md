@@ -53,3 +53,4 @@
 - 2024-05-18: Initialize Go project module and cache package structure
 - 2024-05-21: Replay WAL log on server startup to restore state
 - 2024-05-29: Add tests for parsing protocol strings
+- 2024-06-03: Support WAL (Write-Ahead Log) for simple persistence
