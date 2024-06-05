@@ -55,3 +55,4 @@
 - 2024-05-29: Add tests for parsing protocol strings
 - 2024-06-03: Support WAL (Write-Ahead Log) for simple persistence
 - 2024-06-05: Replay WAL log on server startup to restore state
+- 2024-06-05: Add unit tests for cache Get, Set, and Delete
