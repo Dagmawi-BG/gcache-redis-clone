@@ -59,3 +59,4 @@
 - 2024-06-07: Connect TCP handler to cache controller logic
 - 2024-06-09: Add item eviction timer to purge expired TTL keys
 - 2024-06-10: Add item eviction timer to purge expired TTL keys
+- 2024-06-10: Add DEL and KEYS commands to TCP server interface
