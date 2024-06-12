@@ -60,3 +60,4 @@
 - 2024-06-09: Add item eviction timer to purge expired TTL keys
 - 2024-06-10: Add item eviction timer to purge expired TTL keys
 - 2024-06-10: Add DEL and KEYS commands to TCP server interface
+- 2024-06-12: Handle client connection close and EOF gracefully
