@@ -62,3 +62,4 @@
 - 2024-06-10: Add DEL and KEYS commands to TCP server interface
 - 2024-06-12: Handle client connection close and EOF gracefully
 - 2024-06-26: Connect TCP handler to cache controller logic
+- 2024-06-30: Implement memory statistics diagnostic endpoint
