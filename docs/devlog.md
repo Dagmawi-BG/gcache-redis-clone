@@ -63,3 +63,4 @@
 - 2024-06-12: Handle client connection close and EOF gracefully
 - 2024-06-26: Connect TCP handler to cache controller logic
 - 2024-06-30: Implement memory statistics diagnostic endpoint
+- 2024-07-01: Support WAL (Write-Ahead Log) for simple persistence
