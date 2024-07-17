@@ -66,3 +66,4 @@
 - 2024-07-01: Support WAL (Write-Ahead Log) for simple persistence
 - 2024-07-03: Implement memory statistics diagnostic endpoint
 - 2024-07-12: Initialize Go project module and cache package structure
+- 2024-07-17: Implement basic thread-safe key-value cache using sync.RWMutex
