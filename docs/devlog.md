@@ -69,3 +69,4 @@
 - 2024-07-17: Implement basic thread-safe key-value cache using sync.RWMutex
 - 2024-07-17: Refactor connection pool handling
 - 2024-07-18: Write concurrency benchmarks for cache reads vs writes
+- 2024-07-23: Add DEL and KEYS commands to TCP server interface
