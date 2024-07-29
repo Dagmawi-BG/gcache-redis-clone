@@ -70,3 +70,4 @@
 - 2024-07-17: Refactor connection pool handling
 - 2024-07-18: Write concurrency benchmarks for cache reads vs writes
 - 2024-07-23: Add DEL and KEYS commands to TCP server interface
+- 2024-07-29: Build interactive CLI client for testing connection
