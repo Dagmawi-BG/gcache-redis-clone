@@ -73,3 +73,4 @@
 - 2024-07-29: Build interactive CLI client for testing connection
 - 2024-07-30: Add DEL and KEYS commands to TCP server interface
 - 2024-08-06: Add unit tests for cache Get, Set, and Delete
+- 2024-08-07: Write concurrency benchmarks for cache reads vs writes
