@@ -75,3 +75,4 @@
 - 2024-08-06: Add unit tests for cache Get, Set, and Delete
 - 2024-08-07: Write concurrency benchmarks for cache reads vs writes
 - 2024-08-08: Implement basic thread-safe key-value cache using sync.RWMutex
+- 2024-08-08: Setup TCP server socket listener on port 6379
