@@ -78,3 +78,4 @@
 - 2024-08-08: Setup TCP server socket listener on port 6379
 - 2024-08-08: Support EX (expire) option in SET command
 - 2024-08-13: Optimize evictor ticker frequency and lock contention
+- 2024-08-13: Optimize TCP write buffer sizes
