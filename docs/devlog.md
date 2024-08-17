@@ -80,3 +80,4 @@
 - 2024-08-13: Optimize evictor ticker frequency and lock contention
 - 2024-08-13: Optimize TCP write buffer sizes
 - 2024-08-13: Build interactive CLI client for testing connection
+- 2024-08-17: Write concurrency benchmarks for cache reads vs writes
