@@ -83,3 +83,4 @@
 - 2024-08-17: Write concurrency benchmarks for cache reads vs writes
 - 2024-08-19: Support EX (expire) option in SET command
 - 2024-08-20: Optimize TCP write buffer sizes
+- 2024-08-20: Implement basic thread-safe key-value cache using sync.RWMutex
