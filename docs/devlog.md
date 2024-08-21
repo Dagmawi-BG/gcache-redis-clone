@@ -86,3 +86,4 @@
 - 2024-08-20: Implement basic thread-safe key-value cache using sync.RWMutex
 - 2024-08-21: Handle client connection close and EOF gracefully
 - 2024-08-21: Build interactive CLI client for testing connection
+- 2024-08-21: Implement memory statistics diagnostic endpoint
