@@ -91,3 +91,4 @@
 - 2024-08-29: Add unit tests for cache Get, Set, and Delete
 - 2024-08-31: Write concurrency benchmarks for cache reads vs writes
 - 2024-08-31: Support EX (expire) option in SET command
+- 2024-09-02: Build parser for custom TCP text protocol
