@@ -93,3 +93,4 @@
 - 2024-08-31: Support EX (expire) option in SET command
 - 2024-09-02: Build parser for custom TCP text protocol
 - 2024-09-04: Implement basic thread-safe key-value cache using sync.RWMutex
+- 2024-09-04: Build interactive CLI client for testing connection
