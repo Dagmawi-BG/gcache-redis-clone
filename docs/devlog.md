@@ -95,3 +95,4 @@
 - 2024-09-04: Implement basic thread-safe key-value cache using sync.RWMutex
 - 2024-09-04: Build interactive CLI client for testing connection
 - 2024-09-07: Optimize TCP write buffer sizes
+- 2024-09-11: Support EX (expire) option in SET command
