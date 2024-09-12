@@ -96,3 +96,4 @@
 - 2024-09-04: Build interactive CLI client for testing connection
 - 2024-09-07: Optimize TCP write buffer sizes
 - 2024-09-11: Support EX (expire) option in SET command
+- 2024-09-12: Optimize evictor ticker frequency and lock contention
