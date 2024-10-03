@@ -99,3 +99,4 @@
 - 2024-09-12: Optimize evictor ticker frequency and lock contention
 - 2024-09-14: Optimize evictor ticker frequency and lock contention
 - 2024-09-17: Add tests for parsing protocol strings
+- 2024-10-03: Support EX (expire) option in SET command
