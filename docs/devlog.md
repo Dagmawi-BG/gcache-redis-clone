@@ -102,3 +102,4 @@
 - 2024-10-03: Support EX (expire) option in SET command
 - 2024-10-03: Optimize TCP write buffer sizes
 - 2024-10-03: Replay WAL log on server startup to restore state
+- 2024-10-10: Add item eviction timer to purge expired TTL keys
