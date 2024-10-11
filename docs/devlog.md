@@ -104,3 +104,4 @@
 - 2024-10-03: Replay WAL log on server startup to restore state
 - 2024-10-10: Add item eviction timer to purge expired TTL keys
 - 2024-10-11: Implement memory statistics diagnostic endpoint
+- 2024-10-11: Add DEL and KEYS commands to TCP server interface
