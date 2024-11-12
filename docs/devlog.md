@@ -107,3 +107,4 @@
 - 2024-10-11: Add DEL and KEYS commands to TCP server interface
 - 2024-11-08: Initialize Go project module and cache package structure
 - 2024-11-11: Add tests for parsing protocol strings
+- 2024-11-12: Optimize TCP write buffer sizes
