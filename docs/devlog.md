@@ -109,3 +109,4 @@
 - 2024-11-11: Add tests for parsing protocol strings
 - 2024-11-12: Optimize TCP write buffer sizes
 - 2024-11-12: Refactor connection pool handling
+- 2024-11-14: Fix race condition in eviction timer loop
