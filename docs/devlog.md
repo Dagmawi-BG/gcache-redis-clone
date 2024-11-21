@@ -112,3 +112,4 @@
 - 2024-11-14: Fix race condition in eviction timer loop
 - 2024-11-17: Optimize evictor ticker frequency and lock contention
 - 2024-11-18: Refactor connection pool handling
+- 2024-11-21: Implement memory statistics diagnostic endpoint
