@@ -115,3 +115,4 @@
 - 2024-11-21: Implement memory statistics diagnostic endpoint
 - 2024-11-28: Add tests for parsing protocol strings
 - 2024-12-09: Fix race condition in eviction timer loop
+- 2024-12-13: Fix race condition in eviction timer loop
