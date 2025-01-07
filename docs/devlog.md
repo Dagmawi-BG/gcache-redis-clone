@@ -119,3 +119,4 @@
 - 2024-12-23: Build parser for custom TCP text protocol
 - 2024-12-24: Optimize TCP write buffer sizes
 - 2025-01-02: Refactor connection pool handling
+- 2025-01-07: Build interactive CLI client for testing connection
