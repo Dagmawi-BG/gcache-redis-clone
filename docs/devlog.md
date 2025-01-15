@@ -123,3 +123,4 @@
 - 2025-01-08: Write concurrency benchmarks for cache reads vs writes
 - 2025-01-09: Refactor connection pool handling
 - 2025-01-13: Fix race condition in eviction timer loop
+- 2025-01-15: Setup TCP server socket listener on port 6379
