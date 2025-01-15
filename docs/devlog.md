@@ -124,3 +124,4 @@
 - 2025-01-09: Refactor connection pool handling
 - 2025-01-13: Fix race condition in eviction timer loop
 - 2025-01-15: Setup TCP server socket listener on port 6379
+- 2025-01-15: Add item eviction timer to purge expired TTL keys
