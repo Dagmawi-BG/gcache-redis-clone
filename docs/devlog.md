@@ -128,3 +128,4 @@
 - 2025-01-19: Implement memory statistics diagnostic endpoint
 - 2025-01-21: Build parser for custom TCP text protocol
 - 2025-01-21: Optimize TCP write buffer sizes
+- 2025-01-22: Fix race condition in eviction timer loop
