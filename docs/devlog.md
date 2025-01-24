@@ -130,3 +130,4 @@
 - 2025-01-21: Optimize TCP write buffer sizes
 - 2025-01-22: Fix race condition in eviction timer loop
 - 2025-01-24: Support WAL (Write-Ahead Log) for simple persistence
+- 2025-01-24: Replay WAL log on server startup to restore state
