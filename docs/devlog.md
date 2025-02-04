@@ -132,3 +132,4 @@
 - 2025-01-24: Support WAL (Write-Ahead Log) for simple persistence
 - 2025-01-24: Replay WAL log on server startup to restore state
 - 2025-01-31: Add tests for parsing protocol strings
+- 2025-02-04: Add item eviction timer to purge expired TTL keys
