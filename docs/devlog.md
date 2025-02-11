@@ -133,3 +133,4 @@
 - 2025-01-24: Replay WAL log on server startup to restore state
 - 2025-01-31: Add tests for parsing protocol strings
 - 2025-02-04: Add item eviction timer to purge expired TTL keys
+- 2025-02-11: Add unit tests for cache Get, Set, and Delete
