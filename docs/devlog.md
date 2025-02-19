@@ -134,3 +134,4 @@
 - 2025-01-31: Add tests for parsing protocol strings
 - 2025-02-04: Add item eviction timer to purge expired TTL keys
 - 2025-02-11: Add unit tests for cache Get, Set, and Delete
+- 2025-02-19: Implement basic thread-safe key-value cache using sync.RWMutex
