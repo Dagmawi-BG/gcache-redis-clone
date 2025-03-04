@@ -137,3 +137,4 @@
 - 2025-02-19: Implement basic thread-safe key-value cache using sync.RWMutex
 - 2025-02-28: Implement basic thread-safe key-value cache using sync.RWMutex
 - 2025-03-03: Handle client connection close and EOF gracefully
+- 2025-03-04: Add DEL and KEYS commands to TCP server interface
