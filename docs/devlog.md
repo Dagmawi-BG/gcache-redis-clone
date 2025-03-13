@@ -140,3 +140,4 @@
 - 2025-03-04: Add DEL and KEYS commands to TCP server interface
 - 2025-03-10: Handle client connection close and EOF gracefully
 - 2025-03-12: Add tests for parsing protocol strings
+- 2025-03-13: Add item eviction timer to purge expired TTL keys
