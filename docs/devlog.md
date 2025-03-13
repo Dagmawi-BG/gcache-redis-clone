@@ -141,3 +141,4 @@
 - 2025-03-10: Handle client connection close and EOF gracefully
 - 2025-03-12: Add tests for parsing protocol strings
 - 2025-03-13: Add item eviction timer to purge expired TTL keys
+- 2025-03-13: Add tests for parsing protocol strings
