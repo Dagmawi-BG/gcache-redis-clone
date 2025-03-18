@@ -145,3 +145,4 @@
 - 2025-03-14: Add item eviction timer to purge expired TTL keys
 - 2025-03-17: Fix race condition in eviction timer loop
 - 2025-03-17: Implement basic thread-safe key-value cache using sync.RWMutex
+- 2025-03-18: Connect TCP handler to cache controller logic
