@@ -148,3 +148,4 @@
 - 2025-03-18: Connect TCP handler to cache controller logic
 - 2025-03-18: Support WAL (Write-Ahead Log) for simple persistence
 - 2025-03-19: Add unit tests for cache Get, Set, and Delete
+- 2025-03-29: Setup TCP server socket listener on port 6379
