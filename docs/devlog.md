@@ -150,3 +150,4 @@
 - 2025-03-19: Add unit tests for cache Get, Set, and Delete
 - 2025-03-29: Setup TCP server socket listener on port 6379
 - 2025-04-01: Setup TCP server socket listener on port 6379
+- 2025-04-08: Add DEL and KEYS commands to TCP server interface
