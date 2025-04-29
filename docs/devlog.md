@@ -156,3 +156,4 @@
 - 2025-04-18: Add tests for parsing protocol strings
 - 2025-04-24: Add DEL and KEYS commands to TCP server interface
 - 2025-04-27: Handle client connection close and EOF gracefully
+- 2025-04-29: Add unit tests for cache Get, Set, and Delete
