@@ -160,3 +160,4 @@
 - 2025-05-05: Handle client connection close and EOF gracefully
 - 2025-05-12: Fix race condition in eviction timer loop
 - 2025-05-12: Add DEL and KEYS commands to TCP server interface
+- 2025-05-13: Support EX (expire) option in SET command
