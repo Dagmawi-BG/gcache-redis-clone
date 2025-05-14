@@ -161,3 +161,4 @@
 - 2025-05-12: Fix race condition in eviction timer loop
 - 2025-05-12: Add DEL and KEYS commands to TCP server interface
 - 2025-05-13: Support EX (expire) option in SET command
+- 2025-05-14: Add tests for parsing protocol strings
