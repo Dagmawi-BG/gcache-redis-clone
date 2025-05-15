@@ -163,3 +163,4 @@
 - 2025-05-13: Support EX (expire) option in SET command
 - 2025-05-14: Add tests for parsing protocol strings
 - 2025-05-15: Setup TCP server socket listener on port 6379
+- 2025-05-15: Fix race condition in eviction timer loop
