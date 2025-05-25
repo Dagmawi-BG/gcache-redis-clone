@@ -168,3 +168,4 @@
 - 2025-05-17: Optimize evictor ticker frequency and lock contention
 - 2025-05-20: Support WAL (Write-Ahead Log) for simple persistence
 - 2025-05-25: Add DEL and KEYS commands to TCP server interface
+- 2025-05-25: Implement basic thread-safe key-value cache using sync.RWMutex
