@@ -167,3 +167,4 @@
 - 2025-05-16: Fix race condition in eviction timer loop
 - 2025-05-17: Optimize evictor ticker frequency and lock contention
 - 2025-05-20: Support WAL (Write-Ahead Log) for simple persistence
+- 2025-05-25: Add DEL and KEYS commands to TCP server interface
