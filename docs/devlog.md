@@ -172,3 +172,4 @@
 - 2025-05-26: Implement memory statistics diagnostic endpoint
 - 2025-05-29: Add item eviction timer to purge expired TTL keys
 - 2025-05-31: Connect TCP handler to cache controller logic
+- 2025-06-04: Handle client connection close and EOF gracefully
