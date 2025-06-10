@@ -174,3 +174,4 @@
 - 2025-05-31: Connect TCP handler to cache controller logic
 - 2025-06-04: Handle client connection close and EOF gracefully
 - 2025-06-04: Support EX (expire) option in SET command
+- 2025-06-10: Fix race condition in eviction timer loop
