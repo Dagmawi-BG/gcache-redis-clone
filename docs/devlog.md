@@ -177,3 +177,4 @@
 - 2025-06-10: Fix race condition in eviction timer loop
 - 2025-06-18: Add unit tests for cache Get, Set, and Delete
 - 2025-06-23: Setup TCP server socket listener on port 6379
+- 2025-06-30: Connect TCP handler to cache controller logic
