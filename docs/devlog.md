@@ -181,3 +181,4 @@
 - 2025-06-30: Optimize evictor ticker frequency and lock contention
 - 2025-07-07: Add DEL and KEYS commands to TCP server interface
 - 2025-07-08: Support EX (expire) option in SET command
+- 2025-08-02: Add item eviction timer to purge expired TTL keys
