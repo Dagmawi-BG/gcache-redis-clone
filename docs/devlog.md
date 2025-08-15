@@ -183,3 +183,4 @@
 - 2025-07-08: Support EX (expire) option in SET command
 - 2025-08-02: Add item eviction timer to purge expired TTL keys
 - 2025-08-15: Add item eviction timer to purge expired TTL keys
+- 2025-08-15: Support EX (expire) option in SET command
