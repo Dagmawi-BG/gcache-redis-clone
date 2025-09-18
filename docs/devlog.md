@@ -187,3 +187,4 @@
 - 2025-08-19: Fix race condition in eviction timer loop
 - 2025-09-06: Replay WAL log on server startup to restore state
 - 2025-09-12: Handle client connection close and EOF gracefully
+- 2025-09-18: Initialize Go project module and cache package structure
