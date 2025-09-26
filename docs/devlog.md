@@ -188,3 +188,4 @@
 - 2025-09-06: Replay WAL log on server startup to restore state
 - 2025-09-12: Handle client connection close and EOF gracefully
 - 2025-09-18: Initialize Go project module and cache package structure
+- 2025-09-26: Write concurrency benchmarks for cache reads vs writes
