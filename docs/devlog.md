@@ -189,3 +189,4 @@
 - 2025-09-12: Handle client connection close and EOF gracefully
 - 2025-09-18: Initialize Go project module and cache package structure
 - 2025-09-26: Write concurrency benchmarks for cache reads vs writes
+- 2025-09-29: Add DEL and KEYS commands to TCP server interface
