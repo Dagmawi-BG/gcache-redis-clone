@@ -192,3 +192,4 @@
 - 2025-09-29: Add DEL and KEYS commands to TCP server interface
 - 2025-10-02: Refactor connection pool handling
 - 2025-10-02: Optimize evictor ticker frequency and lock contention
+- 2025-10-02: Implement memory statistics diagnostic endpoint
