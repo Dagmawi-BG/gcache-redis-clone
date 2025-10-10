@@ -194,3 +194,4 @@
 - 2025-10-02: Optimize evictor ticker frequency and lock contention
 - 2025-10-02: Implement memory statistics diagnostic endpoint
 - 2025-10-09: Refactor connection pool handling
+- 2025-10-10: Add item eviction timer to purge expired TTL keys
