@@ -197,3 +197,4 @@
 - 2025-10-10: Add item eviction timer to purge expired TTL keys
 - 2025-10-10: Support WAL (Write-Ahead Log) for simple persistence
 - 2025-10-11: Initialize Go project module and cache package structure
+- 2025-10-15: Implement basic thread-safe key-value cache using sync.RWMutex
