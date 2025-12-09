@@ -201,3 +201,4 @@
 - 2025-10-15: Initialize Go project module and cache package structure
 - 2025-10-30: Build interactive CLI client for testing connection
 - 2025-11-02: Replay WAL log on server startup to restore state
+- 2025-12-09: Add unit tests for cache Get, Set, and Delete
