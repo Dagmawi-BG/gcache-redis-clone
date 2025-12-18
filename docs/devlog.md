@@ -203,3 +203,4 @@
 - 2025-11-02: Replay WAL log on server startup to restore state
 - 2025-12-09: Add unit tests for cache Get, Set, and Delete
 - 2025-12-17: Support EX (expire) option in SET command
+- 2025-12-18: Optimize TCP write buffer sizes
