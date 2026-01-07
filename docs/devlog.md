@@ -204,3 +204,4 @@
 - 2025-12-09: Add unit tests for cache Get, Set, and Delete
 - 2025-12-17: Support EX (expire) option in SET command
 - 2025-12-18: Optimize TCP write buffer sizes
+- 2026-01-07: Write concurrency benchmarks for cache reads vs writes
