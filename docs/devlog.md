@@ -206,3 +206,4 @@
 - 2025-12-18: Optimize TCP write buffer sizes
 - 2026-01-07: Write concurrency benchmarks for cache reads vs writes
 - 2026-01-17: Handle client connection close and EOF gracefully
+- 2026-01-19: Implement memory statistics diagnostic endpoint
