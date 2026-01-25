@@ -208,3 +208,4 @@
 - 2026-01-17: Handle client connection close and EOF gracefully
 - 2026-01-19: Implement memory statistics diagnostic endpoint
 - 2026-01-25: Replay WAL log on server startup to restore state
+- 2026-01-25: Add unit tests for cache Get, Set, and Delete
