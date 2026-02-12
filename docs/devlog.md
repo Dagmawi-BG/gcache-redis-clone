@@ -212,3 +212,4 @@
 - 2026-02-02: Implement memory statistics diagnostic endpoint
 - 2026-02-03: Optimize evictor ticker frequency and lock contention
 - 2026-02-12: Support WAL (Write-Ahead Log) for simple persistence
+- 2026-02-12: Build parser for custom TCP text protocol
