@@ -211,3 +211,4 @@
 - 2026-01-25: Add unit tests for cache Get, Set, and Delete
 - 2026-02-02: Implement memory statistics diagnostic endpoint
 - 2026-02-03: Optimize evictor ticker frequency and lock contention
+- 2026-02-12: Support WAL (Write-Ahead Log) for simple persistence
