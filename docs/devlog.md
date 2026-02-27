@@ -214,3 +214,4 @@
 - 2026-02-12: Support WAL (Write-Ahead Log) for simple persistence
 - 2026-02-12: Build parser for custom TCP text protocol
 - 2026-02-26: Add unit tests for cache Get, Set, and Delete
+- 2026-02-27: Fix race condition in eviction timer loop
