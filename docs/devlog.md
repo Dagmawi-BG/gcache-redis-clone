@@ -217,3 +217,4 @@
 - 2026-02-27: Fix race condition in eviction timer loop
 - 2026-02-27: Handle client connection close and EOF gracefully
 - 2026-03-03: Add DEL and KEYS commands to TCP server interface
+- 2026-03-04: Replay WAL log on server startup to restore state
