@@ -219,3 +219,4 @@
 - 2026-03-03: Add DEL and KEYS commands to TCP server interface
 - 2026-03-04: Replay WAL log on server startup to restore state
 - 2026-03-20: Connect TCP handler to cache controller logic
+- 2026-03-24: Add DEL and KEYS commands to TCP server interface
