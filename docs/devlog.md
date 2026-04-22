@@ -223,3 +223,4 @@
 - 2026-04-03: Add unit tests for cache Get, Set, and Delete
 - 2026-04-08: Add unit tests for cache Get, Set, and Delete
 - 2026-04-16: Connect TCP handler to cache controller logic
+- 2026-04-22: Support EX (expire) option in SET command
