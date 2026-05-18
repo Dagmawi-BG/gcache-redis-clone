@@ -225,3 +225,4 @@
 - 2026-04-16: Connect TCP handler to cache controller logic
 - 2026-04-22: Support EX (expire) option in SET command
 - 2026-05-12: Optimize TCP write buffer sizes
+- 2026-05-18: Replay WAL log on server startup to restore state
