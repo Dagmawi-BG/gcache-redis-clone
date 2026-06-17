@@ -228,3 +228,4 @@
 - 2026-05-18: Replay WAL log on server startup to restore state
 - 2026-05-20: Add tests for parsing protocol strings
 - 2026-05-25: Build parser for custom TCP text protocol
+- 2026-06-17: Setup TCP server socket listener on port 6379
